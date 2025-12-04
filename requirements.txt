@@ -1,0 +1,24 @@
+# Core Dependencies
+streamlit==1.39.0
+python-dotenv==1.0.0
+
+# LangChain Core
+langchain==0.3.11
+langchain-core==0.3.24
+langchain-community==0.3.11
+
+# Groq Integration
+langchain-groq==0.2.1
+groq==0.11.0
+
+# Vector Store
+faiss-cpu==1.9.0
+
+# Embeddings
+sentence-transformers==3.3.1
+
+# PDF Processing
+PyPDF2==3.0.1
+
+# Additional utilities
+tiktoken==0.8.0
